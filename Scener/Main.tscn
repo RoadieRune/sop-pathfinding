@@ -1,0 +1,236 @@
+[gd_scene format=3 uid="uid://by8xr4xub8e0p"]
+
+[ext_resource type="Script" uid="uid://71facdlti63m" path="res://Scripts/UI/Main.gd" id="1_e2c0f"]
+[ext_resource type="Script" uid="uid://coo0i5qsijf3u" path="res://Scripts/UI/GridView.gd" id="2_dg41f"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_hseparator"]
+color = Color(0.5, 0.5, 0.5, 1)
+grow_begin = 0.0
+grow_end = 0.0
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_vseparator"]
+color = Color(0.5, 0.5, 0.5, 1)
+grow_begin = 0.0
+grow_end = 0.0
+vertical = true
+
+[node name="Main" type="Control" unique_id=417404140]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e2c0f")
+
+[node name="GridView" type="Control" parent="." unique_id=1573667742]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_dg41f")
+
+[node name="UILayer" type="CanvasLayer" parent="." unique_id=1912025475]
+
+[node name="ScreenMargin" type="MarginContainer" parent="UILayer" unique_id=1000243888]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="LayoutRoot" type="Control" parent="UILayer/ScreenMargin" unique_id=669094074]
+layout_mode = 2
+
+[node name="CasePanel" type="PanelContainer" parent="UILayer/ScreenMargin/LayoutRoot" unique_id=1391422724]
+layout_mode = 1
+offset_right = 60.0
+offset_bottom = 40.0
+
+[node name="MarginContainer" type="MarginContainer" parent="UILayer/ScreenMargin/LayoutRoot/CasePanel" unique_id=1701585184]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UILayer/ScreenMargin/LayoutRoot/CasePanel/MarginContainer" unique_id=2064363]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UILayer/ScreenMargin/LayoutRoot/CasePanel/MarginContainer/VBoxContainer" unique_id=29517507]
+layout_mode = 2
+text = "Cases"
+horizontal_alignment = 1
+
+[node name="CaseList" type="VBoxContainer" parent="UILayer/ScreenMargin/LayoutRoot/CasePanel/MarginContainer/VBoxContainer" unique_id=534822707]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ControlPanel" type="PanelContainer" parent="UILayer/ScreenMargin/LayoutRoot" unique_id=1576393214]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -174.0
+offset_right = 0.0008544922
+offset_bottom = 445.0
+grow_horizontal = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel" unique_id=926851586]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer" unique_id=1595540692]
+layout_mode = 2
+
+[node name="HSeparator4" type="HSeparator" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=1583409711]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_hseparator")
+
+[node name="Label" type="Label" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=852860872]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Farver"
+horizontal_alignment = 1
+
+[node name="HSeparator1" type="HSeparator" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=707205266]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_hseparator")
+
+[node name="ColStart" type="CheckBox" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=1795766640]
+unique_name_in_owner = true
+layout_mode = 2
+button_pressed = true
+text = "Start/mål"
+
+[node name="ColPath" type="CheckBox" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=1256712460]
+unique_name_in_owner = true
+layout_mode = 2
+button_pressed = true
+text = "Valgt rute"
+
+[node name="ColExplored" type="CheckBox" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=1867218396]
+unique_name_in_owner = true
+layout_mode = 2
+button_pressed = true
+text = "Udforskede felter"
+
+[node name="ShowTerrain" type="CheckBox" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=1046328212]
+unique_name_in_owner = true
+layout_mode = 2
+button_pressed = true
+text = "Vis vægte"
+
+[node name="RainbowSteps" type="CheckBox" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=1189918736]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Alle trin (regnbue)"
+
+[node name="HSeparator2" type="HSeparator" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=1805847688]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_hseparator")
+
+[node name="RunLabel" type="Label" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=599787038]
+layout_mode = 2
+text = "Kørsel"
+horizontal_alignment = 1
+
+[node name="HSeparator3" type="HSeparator" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=642745004]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_hseparator")
+
+[node name="Diagonals" type="CheckBox" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=832262387]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Tillad diagonaler"
+
+[node name="Algo" type="OptionButton" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=82401110]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Run" type="Button" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=1188729645]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Kør"
+
+[node name="RunBench" type="Button" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=1754970765]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Kør 10.000"
+
+[node name="Info" type="Label" parent="UILayer/ScreenMargin/LayoutRoot/ControlPanel/MarginContainer/VBoxContainer" unique_id=2021556707]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="StepPanel" type="PanelContainer" parent="UILayer/ScreenMargin/LayoutRoot" unique_id=1903556323]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel" unique_id=271344527]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel/MarginContainer" unique_id=52704341]
+layout_mode = 2
+
+[node name="StepBack" type="Button" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel/MarginContainer/HBoxContainer" unique_id=602319]
+unique_name_in_owner = true
+layout_mode = 2
+text = "<"
+
+[node name="Play" type="Button" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel/MarginContainer/HBoxContainer" unique_id=1843069140]
+unique_name_in_owner = true
+layout_mode = 2
+toggle_mode = true
+text = "Afspil"
+
+[node name="StepFwd" type="Button" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel/MarginContainer/HBoxContainer" unique_id=1282905930]
+unique_name_in_owner = true
+layout_mode = 2
+text = ">"
+
+[node name="StepSlider" type="HSlider" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel/MarginContainer/HBoxContainer" unique_id=1919667961]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="StepLabel" type="Label" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel/MarginContainer/HBoxContainer" unique_id=1351163158]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Trin 0 / 0"
+
+[node name="VSeparator" type="VSeparator" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel/MarginContainer/HBoxContainer" unique_id=2133397930]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_vseparator")
+
+[node name="Label" type="Label" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel/MarginContainer/HBoxContainer" unique_id=1952745207]
+layout_mode = 2
+text = "Hastighed"
+
+[node name="Speed" type="SpinBox" parent="UILayer/ScreenMargin/LayoutRoot/StepPanel/MarginContainer/HBoxContainer" unique_id=1616875458]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(145, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 1000.0
+value = 5.0
+suffix = "trin/s"

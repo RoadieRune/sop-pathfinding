@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://by8xr4xub8e0p"]
+
+[ext_resource type="Script" uid="uid://71facdlti63m" path="res://Scripts/UI/Main.gd" id="1_e2c0f"]
+[ext_resource type="Script" uid="uid://coo0i5qsijf3u" path="res://Scripts/UI/GridView.gd" id="2_dg41f"]
+
+[node name="Main" type="Control" unique_id=417404140]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e2c0f")
+
+[node name="GridView" type="Control" parent="." unique_id=1573667742]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_dg41f")

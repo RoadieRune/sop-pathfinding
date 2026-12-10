@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://by8xr4xub8e0p"]
+
+[ext_resource type="Script" uid="uid://71facdlti63m" path="res://Scripts/UI/Main.gd" id="1_e2c0f"]
+[ext_resource type="Script" uid="uid://coo0i5qsijf3u" path="res://Scripts/UI/GridView.gd" id="2_dg41f"]
+
+[node name="Main" type="Control" unique_id=417404140]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e2c0f")
+
+[node name="GridView" type="Control" parent="." unique_id=1573667742]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_dg41f")
+
+[node name="UILayer" type="CanvasLayer" parent="." unique_id=1912025475]
+
+[node name="CasePanel" type="PanelContainer" parent="UILayer" unique_id=1391422724]
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 51.0
+offset_bottom = 46.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UILayer/CasePanel" unique_id=2064363]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UILayer/CasePanel/VBoxContainer" unique_id=29517507]
+layout_mode = 2
+text = "Cases"
+
+[node name="CaseList" type="VBoxContainer" parent="UILayer/CasePanel/VBoxContainer" unique_id=534822707]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ControlPanel" type="PanelContainer" parent="UILayer" unique_id=1576393214]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -171.0
+offset_top = 7.0
+offset_right = -6.9995117
+offset_bottom = 240.0
+grow_horizontal = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UILayer/ControlPanel" unique_id=1595540692]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UILayer/ControlPanel/VBoxContainer" unique_id=852860872]
+unique_name_in_owner = true
+layout_mode = 2
+text = " Farver"
+
+[node name="ColStart" type="CheckBox" parent="UILayer/ControlPanel/VBoxContainer" unique_id=1795766640]
+unique_name_in_owner = true
+layout_mode = 2
+button_pressed = true
+text = "Start/mål"
+
+[node name="ColPath" type="CheckBox" parent="UILayer/ControlPanel/VBoxContainer" unique_id=1256712460]
+unique_name_in_owner = true
+layout_mode = 2
+button_pressed = true
+text = "Valgt rute"
+
+[node name="ColExplored" type="CheckBox" parent="UILayer/ControlPanel/VBoxContainer" unique_id=1867218396]
+unique_name_in_owner = true
+layout_mode = 2
+button_pressed = true
+text = "Udforskede felter"
+
+[node name="HSeparator" type="HSeparator" parent="UILayer/ControlPanel/VBoxContainer" unique_id=1805847688]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Diagonals" type="CheckBox" parent="UILayer/ControlPanel/VBoxContainer" unique_id=832262387]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Tillad diagonaler"
+
+[node name="OptionButton" type="OptionButton" parent="UILayer/ControlPanel/VBoxContainer" unique_id=82401110]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Run" type="Button" parent="UILayer/ControlPanel/VBoxContainer" unique_id=1188729645]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Kør"
+
+[node name="RunBench" type="Button" parent="UILayer/ControlPanel/VBoxContainer" unique_id=1754970765]
+layout_mode = 2
+text = "Kør 10.000"
+
+[node name="Info" type="Label" parent="UILayer/ControlPanel/VBoxContainer" unique_id=2021556707]
+unique_name_in_owner = true
+layout_mode = 2
